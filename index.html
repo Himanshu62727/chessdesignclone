@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js" integrity="sha512-xRllwz2gdZciIB+AkEbeq+gVhX8VB8XsfqeFbUh+SzHlN96dEduwtTuVuc2u9EROlmW9+yhRlxjif66ORpsgVA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <title>Chess-Play-Game</title>
+</head>
+<body>
+    
+    <h1 style="text-align: center;">Chess Game</h1> 
+
+    <div id="chess-box">
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254464/isolated/preview/07ad41d238a3d671532056601358982a-rook-chess-piece-black-color-stroke.png" alt="rock" id="chess-giti"></div>
+        <div class="boxes"><img src="https://png.pngtree.com/png-vector/20221210/ourmid/pngtree-black-chess-knight-horse-stallion-png-image_6519423.png" alt="horse" id="chess-giti"></div>
+        <div class="boxes"><img src="https://static.vecteezy.com/system/resources/previews/020/004/413/non_2x/3d-rendering-black-bishop-isolated-on-transparent-background-object-clipping-path-on-file-png.png" alt="bishop" id="chess-giti"></div>
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254462/isolated/preview/075b3100edf37f39ea08256ef2cad328-queen-chess-piece-black-color-stroke.png" alt="queen" id="chess-giti"></div>
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254463/isolated/preview/d3b8e342e93e43d757f1552f5e204886-king-chess-piece-black-color-stroke.png" alt="king" id="chess-giti"></div>
+        <div class="boxes"><img src="https://static.vecteezy.com/system/resources/previews/020/004/413/non_2x/3d-rendering-black-bishop-isolated-on-transparent-background-object-clipping-path-on-file-png.png" alt="bishop" id="chess-giti"></div>
+        <div class="boxes"><img src="https://png.pngtree.com/png-vector/20221210/ourmid/pngtree-black-chess-knight-horse-stallion-png-image_6519423.png" alt="horse" id="chess-giti"></div>
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254464/isolated/preview/07ad41d238a3d671532056601358982a-rook-chess-piece-black-color-stroke.png" alt="rock" id="chess-giti"></div>
+
+        <div class="boxes" style="background-color: brown;"><img src="https://static.vecteezy.com/system/resources/previews/020/004/415/non_2x/3d-rendering-black-pawn-isolated-on-transparent-background-object-clipping-path-on-file-png.png" alt="" id="chess-giti"></div>
+        <div class="boxes" style="background-color: white;"><img src="https://static.vecteezy.com/system/resources/previews/020/004/415/non_2x/3d-rendering-black-pawn-isolated-on-transparent-background-object-clipping-path-on-file-png.png" alt="" id="chess-giti"></div>
+        <div class="boxes" style="background-color: brown;"><img src="https://static.vecteezy.com/system/resources/previews/020/004/415/non_2x/3d-rendering-black-pawn-isolated-on-transparent-background-object-clipping-path-on-file-png.png" alt="" id="chess-giti"></div>
+        <div class="boxes" style="background-color: white"><img src="https://static.vecteezy.com/system/resources/previews/020/004/415/non_2x/3d-rendering-black-pawn-isolated-on-transparent-background-object-clipping-path-on-file-png.png" alt="" id="chess-giti"></div>
+        <div class="boxes" style="background-color: brown;"><img src="https://static.vecteezy.com/system/resources/previews/020/004/415/non_2x/3d-rendering-black-pawn-isolated-on-transparent-background-object-clipping-path-on-file-png.png" alt="" id="chess-giti"></div>
+        <div class="boxes" style="background-color: white;"><img src="https://static.vecteezy.com/system/resources/previews/020/004/415/non_2x/3d-rendering-black-pawn-isolated-on-transparent-background-object-clipping-path-on-file-png.png" alt="" id="chess-giti"></div>
+        <div class="boxes" style="background-color: brown;"><img src="https://static.vecteezy.com/system/resources/previews/020/004/415/non_2x/3d-rendering-black-pawn-isolated-on-transparent-background-object-clipping-path-on-file-png.png" alt="" id="chess-giti"></div>
+        <div class="boxes" style="background-color:  white;"><img src="https://static.vecteezy.com/system/resources/previews/020/004/415/non_2x/3d-rendering-black-pawn-isolated-on-transparent-background-object-clipping-path-on-file-png.png" alt="" id="chess-giti"></div>
+
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+
+        <div class="boxes" style="background-color: brown;"></div>
+        <div class="boxes" style="background-color: white;"></div>
+        <div class="boxes" style="background-color: brown;"></div>
+        <div class="boxes" style="background-color: white;"></div>
+        <div class="boxes" style="background-color: brown;"></div>
+        <div class="boxes" style="background-color: white;"></div>
+        <div class="boxes" style="background-color: brown;"></div>
+        <div class="boxes" style="background-color: white;"></div>
+
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+        <div class="boxes"></div>
+
+        <div class="boxes" style="background-color: brown;"></div>
+        <div class="boxes" style="background-color: white;"></div>
+        <div class="boxes" style="background-color: brown;"></div>
+        <div class="boxes" style="background-color: white;"></div>
+        <div class="boxes" style="background-color: brown;"></div>
+        <div class="boxes" style="background-color: white;"></div>
+        <div class="boxes" style="background-color: brown;"></div>
+        <div class="boxes" style="background-color: white;"></div>
+
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254454/isolated/preview/f98c5365b53d68e85d0684de747319f9-white-pawn-chess-piece-color-stroke.png?w=360" alt="" id="chess-giti"></div>
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254454/isolated/preview/f98c5365b53d68e85d0684de747319f9-white-pawn-chess-piece-color-stroke.png?w=360" alt="" id="chess-giti"></div>
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254454/isolated/preview/f98c5365b53d68e85d0684de747319f9-white-pawn-chess-piece-color-stroke.png?w=360" alt="" id="chess-giti"></div>
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254454/isolated/preview/f98c5365b53d68e85d0684de747319f9-white-pawn-chess-piece-color-stroke.png?w=360" alt="" id="chess-giti"></div>
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254454/isolated/preview/f98c5365b53d68e85d0684de747319f9-white-pawn-chess-piece-color-stroke.png?w=360" alt="" id="chess-giti"></div>
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254454/isolated/preview/f98c5365b53d68e85d0684de747319f9-white-pawn-chess-piece-color-stroke.png?w=360" alt="" id="chess-giti"></div>
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254454/isolated/preview/f98c5365b53d68e85d0684de747319f9-white-pawn-chess-piece-color-stroke.png?w=360" alt="" id="chess-giti"></div>
+        <div class="boxes"><img src="https://images.vexels.com/media/users/3/254454/isolated/preview/f98c5365b53d68e85d0684de747319f9-white-pawn-chess-piece-color-stroke.png?w=360" alt="" id="chess-giti"></div>
+
+        <div class="boxes" style="background-color: brown;"><img src="https://static.vecteezy.com/system/resources/thumbnails/045/686/319/small/white-rook-chess-piece-3d-graphic-free-png.png" alt="rock" id="chess-giti"></div>
+        <div class="boxes" style="background-color: white;"><img src="https://images.vexels.com/media/users/3/254453/isolated/preview/db9078abbf42a90e7718f5187065c5ef-white-knight-chess-piece-color-stroke.png" alt="knight" id="chess-giti"></div>
+        <div class="boxes" style="background-color: brown;"><img src="https://static.vecteezy.com/system/resources/previews/029/570/950/non_2x/white-bishop-chess-piece-clipart-flat-design-icon-isolated-on-transparent-background-3d-render-chess-and-board-game-concept-png.png" alt="bishop" id="chess-giti"></div>
+        <div class="boxes" style="background-color: white;"><img src="https://static.vecteezy.com/system/resources/previews/029/479/082/non_2x/white-king-chess-piece-clipart-flat-design-icon-isolated-on-transparent-background-3d-render-chess-and-board-game-concept-png.png" alt="king" id="chess-giti"></div>
+        <div class="boxes" style="background-color: brown;"><img src="https://png.pngtree.com/png-vector/20220610/ourmid/pngtree-white-chess-piece-queen-3d-on-white-background-png-image_4869301.png" alt="queen" id="chess-giti"></div>
+        <div class="boxes" style="background-color: white;"><img src="https://static.vecteezy.com/system/resources/previews/029/570/950/non_2x/white-bishop-chess-piece-clipart-flat-design-icon-isolated-on-transparent-background-3d-render-chess-and-board-game-concept-png.png" alt="bishop" id="chess-giti"></div>
+        <div class="boxes" style="background-color: brown;"><img src="https://images.vexels.com/media/users/3/254453/isolated/preview/db9078abbf42a90e7718f5187065c5ef-white-knight-chess-piece-color-stroke.png" alt="knight" id="chess-giti"></div>
+        <div class="boxes" style="background-color: white;"><img src="https://static.vecteezy.com/system/resources/thumbnails/045/686/319/small/white-rook-chess-piece-3d-graphic-free-png.png" alt="rock" id="chess-giti"></div>
+    </div>
+</body>
+</html>

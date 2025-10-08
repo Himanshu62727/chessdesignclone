@@ -1,0 +1,35 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: antiquewhite;
+}
+
+#chess-box {
+    display: grid;
+    grid-template-columns: repeat(8, 84px);
+    grid-template-rows: repeat(8 , 84px);
+    position: relative;
+    top: 30px;
+    margin-left: 25rem;
+}
+
+.boxes:nth-child(even) {
+    background-color: brown;
+    border: solid 1px white;
+}
+
+.boxes:nth-child(odd) {
+    background-color: white;
+    border: solid 1px black;
+}
+
+#chess-giti {
+    width: 50px;
+    height: 80px;
+    display: flex;
+    justify-self: center;
+}
